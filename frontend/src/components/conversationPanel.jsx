@@ -3,8 +3,6 @@ import icon from "../assets/icon.png"
 import {useEffect, useState} from "react";
 import {getThreads, changeStatusThread} from "../datacalls/threadcalls.jsx"
 
-
-
 let Customers = [
     { id: 1, email: "kaylen.weber@gmail.com", name: "Kaylen", lang: "de" }
 ]
